@@ -1,0 +1,35 @@
+{
+ "reviews": [
+  {
+   "author": "murbain",
+   "date": "Thu, 03 Dec 2026 15:20:45 +0000",
+   "first_seen": "2026-12-05",
+   "guid": "https://wordpress.org/support/topic/simple-secure-and-does-exactly-what-it-promises/",
+   "link": "https://wordpress.org/support/topic/simple-secure-and-does-exactly-what-it-promises/",
+   "stars": null,
+   "text": "Replies: 1 Rating: 5 stars I’m really pleased with how ACreative Private Document Area works. I needed a simple and secure way to share private documents with specific people, without having to send files via email or grant access to my entire site. That’s exactly what this plugin does. Setup took only a few minutes. The interface is clear. Uploading a document, restricting access to it, and allowing the right person to download it is very simple, even for someone who isn’t very tech-savvy. If you need a private document area on WordPress that’s easy to use and reliable for everyday use, I highly recommend giving it a try",
+   "title": "[ACreative Private Document Area] Simple, secure, and does exactly what it promises (5 stars)"
+  },
+  {
+   "author": "steve2031",
+   "date": "Mon, 30 Nov 2026 18:35:50 +0000",
+   "first_seen": "2026-12-05",
+   "guid": "https://wordpress.org/support/topic/semplice-e-ben-fatto/",
+   "link": "https://wordpress.org/support/topic/semplice-e-ben-fatto/",
+   "stars": null,
+   "text": "Replies: 1 Rating: 5 stars I tried this plugin today and really liked it. It’s easy to set up, the interface is clean, and the private download area works without any issues. A simple but really useful idea. Great work by the developer! This topic was modified 4 days, 16 hours ago by steve2031 . This topic was modified 4 days, 16 hours ago by steve2031 . This topic was modified 4 days, 16 hours ago by steve2031 .",
+   "title": "[ACreative Private Document Area] Great plugin for private file sharing (5 stars)"
+  },
+  {
+   "author": "mavidacar",
+   "date": "Mon, 30 Nov 2026 09:28:05 +0000",
+   "first_seen": "2026-12-05",
+   "guid": "https://wordpress.org/support/topic/davvero-utile-semplice-e-ben-realizzato/",
+   "link": "https://wordpress.org/support/topic/davvero-utile-semplice-e-ben-realizzato/",
+   "stars": null,
+   "text": "Replies: 1 Rating: 5 stars Si tratta di un’ottima soluzione per chi desidera offrire ai propri clienti un’area riservata in cui consultare e scaricare documenti personali in modo semplice e sicuro. L’installazione e la configurazione sono intuitive, l’interfaccia è pulita e le funzionalità sono esattamente quelle che servono: ogni utente può accedere esclusivamente ai propri documenti, senza complicazioni. Ho apprezzato particolarmente la gestione dei file protetti, la possibilità di personalizzare l’area riservata e l’integrazione con Elementor, che rende tutto ancora più flessibile. È uno strumento prezioso per professionisti, consulenti e aziende che vogliono offrire un servizio più organizzato e professionale ai propri clienti. Complimenti agli sviluppatori per l’ottimo lavoro! Consigliatissimo!",
+   "title": "[ACreative Private Document Area] Davvero utile, semplice e ben realizzato! (5 stars)"
+  }
+ ],
+ "slug": "acreative-private-document-area"
+}
