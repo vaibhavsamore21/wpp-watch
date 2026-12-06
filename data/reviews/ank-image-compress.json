@@ -1,0 +1,55 @@
+{
+ "reviews": [
+  {
+   "author": "pizzaaeria",
+   "date": "Sun, 06 Dec 2026 08:27:06 +0000",
+   "first_seen": "2026-12-06",
+   "guid": "https://wordpress.org/support/topic/great-image-compression-plugin-4/",
+   "link": "https://wordpress.org/support/topic/great-image-compression-plugin-4/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Simple to configure and works right out of the box. Compressing images helps reduce page weight and improve loading times while keeping visuals looking crisp. Great addition for any site looking to stay fast and optimized.",
+   "title": "[ANK Image Compress and Optimization JPEG & PNG to webp, avif] ​Great image compression plugin (5 stars)"
+  },
+  {
+   "author": "andreyvolkov9299",
+   "date": "Sun, 06 Dec 2026 08:23:37 +0000",
+   "first_seen": "2026-12-06",
+   "guid": "https://wordpress.org/support/topic/clean-and-straightforward-webp-compression/",
+   "link": "https://wordpress.org/support/topic/clean-and-straightforward-webp-compression/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Easy to set up and works smoothly for converting images to WebP without complicating the workflow. Helpful addition for site performance.",
+   "title": "[ANK Image Compress and Optimization JPEG & PNG to webp, avif] Clean and straightforward WebP compression (5 stars)"
+  },
+  {
+   "author": "alikevar",
+   "date": "Sun, 06 Dec 2026 08:15:44 +0000",
+   "first_seen": "2026-12-06",
+   "guid": "https://wordpress.org/support/topic/easy-to-use-and-works-great-100/",
+   "link": "https://wordpress.org/support/topic/easy-to-use-and-works-great-100/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars A simple and useful plugin. It works smoothly, is easy to set up, and does exactly what you need without unnecessary complications. Very helpful and practical!",
+   "title": "[ANK Image Compress and Optimization JPEG & PNG to webp, avif] Easy to use and works great (5 stars)"
+  },
+  {
+   "author": "kosata71",
+   "date": "Sun, 06 Dec 2026 08:03:53 +0000",
+   "first_seen": "2026-12-06",
+   "guid": "https://wordpress.org/support/topic/simple-and-effective-image-compression-plugin/",
+   "link": "https://wordpress.org/support/topic/simple-and-effective-image-compression-plugin/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars ANK Image Compress to WebP is a lightweight and easy-to-use plugin. It compresses images efficiently and converts them to WebP format without making the setup complicated. The interface is straightforward, and the optimization process works smoothly. A great choice for anyone who wants to improve website performance and reduce image file sizes.",
+   "title": "[ANK Image Compress and Optimization JPEG & PNG to webp, avif] Simple and effective image compression plugin (5 stars)"
+  },
+  {
+   "author": "halvasten",
+   "date": "Sun, 06 Dec 2026 07:47:50 +0000",
+   "first_seen": "2026-12-06",
+   "guid": "https://wordpress.org/support/topic/good-thing-22/",
+   "link": "https://wordpress.org/support/topic/good-thing-22/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars A useful module, I’m glad I was one of the first to find it. Extremely practical to use, I reccomend it.",
+   "title": "[ANK Image Compress and Optimization JPEG & PNG to webp, avif] Good thing (5 stars)"
+  }
+ ],
+ "slug": "ank-image-compress"
+}
