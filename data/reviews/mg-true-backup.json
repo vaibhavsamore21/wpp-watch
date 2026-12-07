@@ -1,0 +1,35 @@
+{
+ "reviews": [
+  {
+   "author": "20devloper2003",
+   "date": "Mon, 07 Dec 2026 05:33:03 +0000",
+   "first_seen": "2026-12-07",
+   "guid": "https://wordpress.org/support/topic/backup-plugin-12/",
+   "link": "https://wordpress.org/support/topic/backup-plugin-12/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars I am a WordPress developer, and I found this plugin. I use it because it is one of the best plugins for creating backups and staging sites.",
+   "title": "[MG True Backup – Backup, Restore, Migration & Staging] Backup plugin (5 stars)"
+  },
+  {
+   "author": "rolex20",
+   "date": "Mon, 07 Dec 2026 05:24:28 +0000",
+   "first_seen": "2026-12-07",
+   "guid": "https://wordpress.org/support/topic/backup-plugin-11/",
+   "link": "https://wordpress.org/support/topic/backup-plugin-11/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars I am currently using this plugin, as I believe it is the best option for creating website backups and staging sites.",
+   "title": "[MG True Backup – Backup, Restore, Migration & Staging] Backup plugin (5 stars)"
+  },
+  {
+   "author": "savandholariya",
+   "date": "Mon, 07 Dec 2026 05:10:29 +0000",
+   "first_seen": "2026-12-07",
+   "guid": "https://wordpress.org/support/topic/paid-backup-features-for-free/",
+   "link": "https://wordpress.org/support/topic/paid-backup-features-for-free/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars MG True Backup brings backup, restore, migration and staging together in one free WordPress plugin. Back up your site before making changes, restore it if something goes wrong, or migrate it to a new host or domain. With built-in staging, you can create a copy of your website and test updates, themes and design changes there before touching your live site.",
+   "title": "[MG True Backup – Backup, Restore, Migration & Staging] Paid backup features for free (5 stars)"
+  }
+ ],
+ "slug": "mg-true-backup"
+}
