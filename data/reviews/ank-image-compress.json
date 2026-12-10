@@ -1,6 +1,46 @@
 {
  "reviews": [
   {
+   "author": "jankek",
+   "date": "Thu, 10 Dec 2026 12:58:03 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/fast-media-optimization-without-risking-original-files/",
+   "link": "https://wordpress.org/support/topic/fast-media-optimization-without-risking-original-files/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Great plugin for shrinking heavy images and improving load times while keeping original filenames and URLs intact. Being able to restore original bytes, track saved space, and generate WebP/AVIF sizes makes it a dependable choice for WordPress sites",
+   "title": "[ANK Image Compress and Optimization - JPEG & PNG up to 95% Smaller, WebP & AVIF Sizes] Fast media optimization without risking original files (5 stars)"
+  },
+  {
+   "author": "andreianatoly23",
+   "date": "Wed, 09 Dec 2026 11:41:32 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/simple-and-effective-image/",
+   "link": "https://wordpress.org/support/topic/simple-and-effective-image/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars A great plugin that makes image compression easy and helps reduce file sizes. The WebP and AVIF conversion options are especially useful. Clean, simple, and effective!",
+   "title": "[ANK Image Compress and Optimization - JPEG & PNG up to 95% Smaller, WebP & AVIF Sizes] Simple and Effective Image (5 stars)"
+  },
+  {
+   "author": "peternarouz",
+   "date": "Tue, 08 Dec 2026 12:26:14 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/satisfaied/",
+   "link": "https://wordpress.org/support/topic/satisfaied/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars I’ve had a really positive experience with ANK Image Compress and Optimization. The plugin is easy to use, works smoothly, and helps reduce image file sizes without noticeably affecting their quality. I also appreciate the support for modern formats like WebP and AVIF. It makes website optimization much easier and helps improve loading speed. Definitely a useful plugin that I would recommend to other WordPress users!",
+   "title": "[ANK Image Compress and Optimization - JPEG & PNG up to 95% Smaller, WebP & AVIF Sizes] Satisfaied (5 stars)"
+  },
+  {
+   "author": "ottokrause",
+   "date": "Mon, 07 Dec 2026 11:00:08 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/highly-recommended-809/",
+   "link": "https://wordpress.org/support/topic/highly-recommended-809/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars I’ve been using this compression plugin on my WordPress website and I’m very satisfied with the results. It noticeably helps optimize images and improve page loading speed without making the setup complicated. The interface is simple, and the plugin works smoothly in the background. Great tool that does exactly what I need.",
+   "title": "[ANK Image Compress and Optimization - JPEG & PNG up to 95% Smaller, WebP & AVIF Sizes] Highly recommended! (5 stars)"
+  },
+  {
    "author": "pizzaaeria",
    "date": "Sun, 06 Dec 2026 08:27:06 +0000",
    "first_seen": "2026-12-06",

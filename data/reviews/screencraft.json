@@ -1,0 +1,35 @@
+{
+ "reviews": [
+  {
+   "author": "wpadm1n",
+   "date": "Wed, 09 Dec 2026 19:01:09 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/i-like-it-1095/",
+   "link": "https://wordpress.org/support/topic/i-like-it-1095/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars it’s really good",
+   "title": "[ScreenCraft – Responsive Spacing, Visibility & Breakpoints for Gutenberg] I like it (5 stars)"
+  },
+  {
+   "author": "bondarenkov123",
+   "date": "Wed, 09 Dec 2026 15:10:46 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/nice-lightweight-plugin-4/",
+   "link": "https://wordpress.org/support/topic/nice-lightweight-plugin-4/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Nice lightweight plugin",
+   "title": "[ScreenCraft – Responsive Spacing, Visibility & Breakpoints for Gutenberg] Nice lightweight plugin (5 stars)"
+  },
+  {
+   "author": "orionpro79",
+   "date": "Tue, 08 Dec 2026 13:12:29 +0000",
+   "first_seen": "2026-12-10",
+   "guid": "https://wordpress.org/support/topic/lightweight-and-exactly-what-gutenberg-needs/",
+   "link": "https://wordpress.org/support/topic/lightweight-and-exactly-what-gutenberg-needs/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Great little plugin! Using per-device padding/margin and visibility controls directly in the block editor without bloating the frontend is exactly what I was missing. The theme.json spacing presets support and the clean markup with no extra wrappers are a big plus. The customizable breakpoints for tablet/mobile are a nice touch too. Highly recommended for anyone tired of heavy page builders just to make blocks responsive.",
+   "title": "[ScreenCraft – Responsive Spacing, Visibility & Breakpoints for Gutenberg] Lightweight and exactly what Gutenberg needs (5 stars)"
+  }
+ ],
+ "slug": "screencraft"
+}
