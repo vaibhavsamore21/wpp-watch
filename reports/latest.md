@@ -1,19 +1,19 @@
-# WP Plugin Radar – 2026-12-19
+# WP Plugin Radar – 2026-12-20
 
-Snapshots: 28 · plugins tracked today: 2,815 · 7-day baseline: 2026-12-12 · 30-day baseline: 2026-11-21
+Snapshots: 29 · plugins tracked today: 2,794 · 7-day baseline: 2026-12-13 · 30-day baseline: 2026-11-21
 
 ## 💡 Opportunities spotted
 
-- 'WiseAddons for Elementor – Lightweight Widgets & Animations' grew 3626.5% in downloads (+1,233) – demand is proven in: animation, elementor, elementor-addons, elementor-widgets.
-- 'MG Orders – Order Fulfillment Desk for WooCommerce' grew 1829.4% in downloads (+622) – demand is proven in: order-management, orders, pick-list, tracking.
-- 'PrintLoom – T-Shirt & Product Designer for WooCommerce' grew 1577.1% in downloads (+1,719) – demand is proven in: custom-t-shirt, print-shop, product-customizer, product-designer.
-- 'Mailpuff – AI Email Marketing, Newsletters, Opt-in Forms and Lead Generation' grew 1563.6% in downloads (+2,924) – demand is proven in: email-marketing, mcp, newsletter, optin.
-- 'LATW AI Translation for TranslatePress – Automatic Translation with OpenAI & Gemini' grew 1238.0% in downloads (+1,238) – demand is proven in: ai-translation, auto-translate, automatic-translation, openai.
+- 'MG Orders – Order Fulfillment Desk for WooCommerce' grew 2032.4% in downloads (+691) – demand is proven in: order-management, orders, pick-list, tracking.
+- 'SBS Kalender Assistent' grew 2003.0% in downloads (+661) – demand is proven in: appointments, booking, calendar, scheduling.
+- 'Mailpuff – AI Email Marketing, Newsletters & Signup Forms' grew 1725.7% in downloads (+3,227) – demand is proven in: email-marketing, mcp, newsletter, signup-forms.
+- 'PrintLoom – T-Shirt & Product Designer for WooCommerce' grew 1647.7% in downloads (+1,796) – demand is proven in: custom-t-shirt, print-shop, product-customizer, product-designer.
+- 'MIGUD Media Manager' grew 758.6% in downloads (+751) – demand is proven in: folders, media, media-folders, media-library.
 - 'AI Agent by SiteGround' is growing but only rated 34/100 with 98 ratings – users want it, but they are not happy. Build the better version.
 - 'Google for WooCommerce' is growing but only rated 54/100 with 272 ratings – users want it, but they are not happy. Build the better version.
 - 'WordPress Importer' is growing but only rated 62/100 with 326 ratings – users want it, but they are not happy. Build the better version.
 - 'Image Optimizer – Compress Images and Convert to WebP or AVIF' is growing but only rated 34/100 with 81 ratings – users want it, but they are not happy. Build the better version.
-- 'Contact Form 7' has 62 open support threads, only 24 resolved – poor support is an opening.
+- 'Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention' has 14 open support threads, only 5 resolved – poor support is an opening.
 - 'Polylang' has 20 open support threads, only 7 resolved – poor support is an opening.
 - 'GTM4WP – A Google Tag Manager (GTM) plugin for WordPress' has 12 open support threads, only 2 resolved – poor support is an opening.
 
@@ -21,171 +21,171 @@ Snapshots: 28 · plugins tracked today: 2,815 · 7-day baseline: 2026-12-12 · 3
 
 | Plugin | Age (d) | Active installs | Downloads | DL/day | Ratings | Tags |
 |---|---|---|---|---|---|---|
-| [WP All Import – Order Import for WooCommerce](https://wordpress.org/plugins/wpallimport-order-import-for-woocommerce/) | 5 | 900 | 1,871 | 374.2 | 0 | csv, import, orders, woocommerce |
-| [Zorem Delivery Timeline for WooCommerce](https://wordpress.org/plugins/zorem-delivery-timeline-for-woocommerce/) | 18 | 100 | 1,155 | 64.2 | 0 | delivery-estimate, estimated-delivery, estimated-delivery-date, order-delivery-date |
-| [Contai Connector](https://wordpress.org/plugins/contai-connector/) | 6 | 100 | 227 | 37.8 | 1 | ai, automation, content, publishing |
-| [Lenora Security – Malware Scan, Hack Cleanup & Admin Lock](https://wordpress.org/plugins/lenora-security/) | 7 | 90 | 359 | 51.3 | 0 | admin, hack-cleanup, malware, malware-scanner |
-| [Egariums Bulk Publisher for Printify](https://wordpress.org/plugins/egariums-bulk-publisher-for-printify/) | 6 | 60 | 267 | 44.5 | 0 | bulk-publishing, print-on-demand, printify, woocommerce |
-| [BuildWire – AI Page Builder MCP Server for Elementor & Block Editor](https://wordpress.org/plugins/buildwire/) | 20 | 50 | 707 | 35.4 | 0 | ai, block-editor, elementor, mcp |
-| [Hive Shield – IP Blacklist](https://wordpress.org/plugins/hive-shield-ip-blacklist/) | 7 | 40 | 503 | 71.9 | 0 | blacklist, brute-force, firewall, login-protection |
-| [Pagewind — Visual Page Builder](https://wordpress.org/plugins/pagewind/) | 5 | 40 | 329 | 65.8 | 0 | drag-and-drop, landing-page, page-builder, visual-editor |
-| [Hiperlink SEO – Redirects, Broken Links & Hreflang](https://wordpress.org/plugins/hiperlink-seo/) | 6 | 30 | 550 | 91.7 | 0 | 404, broken-links, hreflang, internal-links |
-| [Prevel Alt Text Generator](https://wordpress.org/plugins/prevel-alt-text-generator/) | 6 | 30 | 377 | 62.8 | 0 | accessibility, ai, alt-text, images |
-| [Studio Digital PDF Archive](https://wordpress.org/plugins/studio-digital-pdf-archive/) | 7 | 30 | 264 | 37.7 | 0 | document-library, document-search, pdf-archive, pdf-viewer |
-| [Newspack Rolling Coverage](https://wordpress.org/plugins/newspack-rolling-coverage/) | 8 | 30 | 258 | 32.2 | 0 | breaking-news, live-updates, liveblog, newspack |
-| [PressSnap](https://wordpress.org/plugins/press-snap/) | 5 | 30 | 203 | 40.6 | 0 | backup, bunny, incremental-backup, restore |
-| [Goodword – Widget, Slider & Badge for Google Reviews](https://wordpress.org/plugins/goodword/) | 14 | 20 | 493 | 35.2 | 0 | google-business-profile, google-reviews, rating, review-slider |
-| [Dottor Marc Security Checkup](https://wordpress.org/plugins/dottor-marc-security-checkup/) | 3 | 20 | 159 | 53.0 | 0 | audit, checksum, hardening, integrity |
-| [Cloudprinter.com](https://wordpress.org/plugins/cloudprinter/) | 4 | 20 | 147 | 36.8 | 0 | dropshipping, fulfillment, print-on-demand, printing |
-| [PrintLoom – T-Shirt & Product Designer for WooCommerce](https://wordpress.org/plugins/printloom/) | 30 | 10 | 1,828 | 60.9 | 1 | custom-t-shirt, print-shop, product-customizer, product-designer |
-| [Paco Live Search & Directory](https://wordpress.org/plugins/paco-live-search/) | 15 | 10 | 662 | 44.1 | 0 | ajax-search, business-directory, directory, listings |
-| [Cyrus SEO Toolkit](https://wordpress.org/plugins/cyrus-seo-toolkit/) | 12 | 10 | 601 | 50.1 | 0 | polylang, schema, seo, sitemap |
-| [5pixel COD for WooCommerce](https://wordpress.org/plugins/5pixel-cod-for-woocommerce/) | 14 | 10 | 596 | 42.6 | 2 | cash-on-delivery, cod, cod-extra-fee, smart-cod |
+| [WP All Import – Order Import for WooCommerce](https://wordpress.org/plugins/wpallimport-order-import-for-woocommerce/) | 6 | 2,000 | 3,251 | 541.8 | 0 | csv, import, orders, woocommerce |
+| [Contai Connector](https://wordpress.org/plugins/contai-connector/) | 7 | 100 | 392 | 56.0 | 1 | ai, automation, content, publishing |
+| [Cookie Rocks Audit – GDPR](https://wordpress.org/plugins/cookie-rocks/) | 12 | 60 | 1,179 | 98.2 | 0 | cookie-audit, cookie-compliance, cookie-policy, cookie-scanner |
+| [Egariums Bulk Publisher for Printify](https://wordpress.org/plugins/egariums-bulk-publisher-for-printify/) | 7 | 60 | 319 | 45.6 | 0 | bulk-publishing, print-on-demand, printify, woocommerce |
+| [Rankit Agent Ready](https://wordpress.org/plugins/rankit-agent-ready/) | 29 | 50 | 1,165 | 40.2 | 2 | ai, ai-crawlers, content-signals, markdown |
+| [Hiperlink SEO – Redirects, Broken Links & Hreflang](https://wordpress.org/plugins/hiperlink-seo/) | 7 | 40 | 611 | 87.3 | 0 | 404, broken-links, hreflang, internal-links |
+| [Pagewind — Visual Page Builder](https://wordpress.org/plugins/pagewind/) | 6 | 40 | 363 | 60.5 | 0 | drag-and-drop, landing-page, page-builder, visual-editor |
+| [Prevel Alt Text Generator](https://wordpress.org/plugins/prevel-alt-text-generator/) | 7 | 30 | 400 | 57.1 | 0 | accessibility, ai, alt-text, images |
+| [Studio Digital PDF Archive](https://wordpress.org/plugins/studio-digital-pdf-archive/) | 8 | 30 | 287 | 35.9 | 0 | document-library, document-search, pdf-archive, pdf-viewer |
+| [PressSnap](https://wordpress.org/plugins/press-snap/) | 6 | 30 | 249 | 41.5 | 0 | backup, bunny, incremental-backup, restore |
+| [Wiztastic: Analytics and Visitor Statistics](https://wordpress.org/plugins/wiztastic-analytics/) | 5 | 20 | 185 | 37.0 | 0 | analytics, cookieless, privacy, statistics |
+| [DeltaMove – Migration, Backup & Push/Pull](https://wordpress.org/plugins/deltamove-migration-backup-pushpull/) | 5 | 20 | 183 | 36.6 | 0 | backup, clone, migration, move |
+| [Dottor Marc Security Checkup](https://wordpress.org/plugins/dottor-marc-security-checkup/) | 4 | 20 | 171 | 42.8 | 0 | audit, checksum, hardening, integrity |
+| [Cloudprinter.com](https://wordpress.org/plugins/cloudprinter/) | 5 | 20 | 158 | 31.6 | 0 | dropshipping, fulfillment, print-on-demand, printing |
+| [TinyKon Optimizer](https://wordpress.org/plugins/tinykon-optimizer/) | 4 | 20 | 145 | 36.2 | 0 | avif, compress-images, image-optimization, resize |
+| [Tegatai Secure](https://wordpress.org/plugins/tegatai-secure/) | 15 | 10 | 959 | 63.9 | 0 | 2fa, firewall, hardening, malware-scanner |
+| [Paco Live Search & Directory](https://wordpress.org/plugins/paco-live-search/) | 16 | 10 | 781 | 48.8 | 0 | ajax-search, business-directory, directory, listings |
+| [Cyrus SEO Toolkit](https://wordpress.org/plugins/cyrus-seo-toolkit/) | 13 | 10 | 623 | 47.9 | 0 | polylang, schema, seo, sitemap |
+| [PixSwipr Lite: Before After Image Slider & Gallery](https://wordpress.org/plugins/pixswipr-lite/) | 15 | 10 | 427 | 28.5 | 0 | before-after, gallery, image-comparison, photo |
+| [Enkrat Cookie](https://wordpress.org/plugins/enkrat-cookie/) | 17 | 10 | 410 | 24.1 | 3 | consent, cookie, cookie-banner, cookie-consent |
 
 ## 🚀 This week: fast risers (highest % download growth)
 
 | Plugin | Δ downloads | Δ % | Δ installs | Rating | Tags |
 |---|---|---|---|---|---|
-| [Tern: Backup, Migration & Restore](https://wordpress.org/plugins/tern-backup-migration-restore/) | +299 | 257.8 | +0 | 0 | backup, disaster-recovery, google-drive, migration |
-| [CraftForms](https://wordpress.org/plugins/craftforms/) | +485 | 197.2 | +0 | 100 | contact-form, email-template, form-builder, forms |
-| [CartTap – Bulk AI Product Description Generator for WooCommerce (Gemini, ChatGPT & Claude)](https://wordpress.org/plugins/carttap-ai-product-description/) | +282 | 172.0 | +0 | 0 | ai, bulk-csv-product-description, product-writer, woocommerce |
-| [Australcode Wishlist & Save for Later for WooCommerce](https://wordpress.org/plugins/australcode-wishlist/) | +389 | 130.5 | +0 | 0 | favorites, price-drop, save-for-later, wishlist |
-| [Hupiko](https://wordpress.org/plugins/hupiko/) | +379 | 123.5 | +0 | 0 | checkout, discounts, returns, turkey |
-| [Nexivyn Suite](https://wordpress.org/plugins/nexivyn-suite/) | +613 | 119.5 | +0 | 0 | addons, elementor, performance, theme-builder |
-| [Felipenor PIX Checkout for Mercado Pago](https://wordpress.org/plugins/felipenor-pix-checkout-for-mercado-pago/) | +230 | 111.1 | +0 | 0 | checkout, mercadopago, payment, pix |
-| [Smartaicategory AI Classifier](https://wordpress.org/plugins/smartaicategory-ai-classifier/) | +325 | 99.7 | +0 | 0 | ai, categories, gemini, openai |
-| [BuildWire – AI Page Builder MCP Server for Elementor & Block Editor](https://wordpress.org/plugins/buildwire/) | +337 | 91.1 | +30 | 0 | ai, block-editor, elementor, mcp |
-| [Ezoic Subscriptions](https://wordpress.org/plugins/ezoic-subscriptions/) | +381 | 90.7 | +0 | 0 | ezoic, membership, payments, paywall |
-| [Aartian Groundswell Connector](https://wordpress.org/plugins/aartian-groundswell-connector/) | +306 | 74.5 | +0 | 0 | automation, blog, content, publishing |
-| [TiboRandevu – Appointment Booking & Reservations](https://wordpress.org/plugins/tiborandevu/) | +268 | 74.0 | +0 | 0 | appointment, booking, calendar, clinic |
-| [Brightfix – AI Site Agent](https://wordpress.org/plugins/brightfix/) | +292 | 69.4 | +0 | 0 | ai, ai-assistant, performance, seo |
-| [Storehuman for WooCommerce](https://wordpress.org/plugins/storehuman-for-woocommerce/) | +296 | 64.1 | +0 | 0 | 3d-avatar, ai-chatbot, ai-sales-assistant, chatbot |
-| [Honeill Media Duplicate Manager](https://wordpress.org/plugins/honeill-media-duplicate-manager/) | +477 | 54.5 | +0 | 0 | cleanup, duplicates, images, media |
+| [Tern: Backup, Migration & Restore](https://wordpress.org/plugins/tern-backup-migration-restore/) | +439 | 292.7 | +0 | 0 | backup, cloud-backup, disaster-recovery, migration |
+| [Cart Tools for WooCommerce](https://wordpress.org/plugins/cart-tools-for-woocommerce/) | +307 | 260.2 | +0 | 0 | add-to-cart, cart-popup, performance, side-cart |
+| [Prevel Alt Text Generator](https://wordpress.org/plugins/prevel-alt-text-generator/) | +276 | 222.6 | +30 | 0 | accessibility, ai, alt-text, images |
+| [Cookie Rocks Audit – GDPR](https://wordpress.org/plugins/cookie-rocks/) | +785 | 199.2 | +0 | 0 | cookie-audit, cookie-compliance, cookie-policy, cookie-scanner |
+| [Glimwick Sidebars](https://wordpress.org/plugins/glimwick-sidebars/) | +235 | 172.8 | +0 | 0 | conditional-sidebar, custom-sidebar, sidebar, sidebars |
+| [Copperquill Min Max Quantity & Minimum Order Amount Rules for WooCommerce](https://wordpress.org/plugins/copperquill-minmax-order-rules-for-woocommerce/) | +288 | 172.5 | +0 | 0 | maximum-quantity, min-max-quantity, minimum-order, minimum-order-quantity |
+| [CraftForms](https://wordpress.org/plugins/craftforms/) | +483 | 164.8 | +0 | 100 | contact-form, email-template, form-builder, forms |
+| [Felipenor PIX Checkout for Mercado Pago](https://wordpress.org/plugins/felipenor-pix-checkout-for-mercado-pago/) | +334 | 145.9 | +0 | 0 | checkout, mercadopago, payment, pix |
+| [Hupiko](https://wordpress.org/plugins/hupiko/) | +431 | 135.5 | +0 | 0 | checkout, discounts, returns, turkey |
+| [Australcode Wishlist & Save for Later for WooCommerce](https://wordpress.org/plugins/australcode-wishlist/) | +379 | 113.5 | +0 | 0 | favorites, price-drop, save-for-later, wishlist |
+| [Smartaicategory AI Classifier](https://wordpress.org/plugins/smartaicategory-ai-classifier/) | +315 | 84.2 | +0 | 0 | ai, categories, gemini, openai |
+| [Taselo Gallery – Photo Gallery, Masonry, Albums & Lightbox](https://wordpress.org/plugins/taselo-gallery/) | +310 | 82.7 | +0 | 0 | bento-grid, image-gallery, justified-gallery, masonry-gallery |
+| [Brightfix – AI Site Agent](https://wordpress.org/plugins/brightfix/) | +362 | 81.2 | +0 | 0 | ai, ai-assistant, performance, seo |
+| [DesignOrbital Starter Blocks](https://wordpress.org/plugins/designorbital-starter-blocks/) | +235 | 77.6 | +0 | 0 | blocks, countdown, gutenberg, patterns |
+| [Aartian Groundswell Connector](https://wordpress.org/plugins/aartian-groundswell-connector/) | +279 | 63.7 | +0 | 0 | automation, blog, content, publishing |
 
 ## 🔥 This week: booming (biggest absolute download gain)
 
 | Plugin | Δ downloads | DL/day | Active installs | Rating |
 |---|---|---|---|---|
-| [Yoast SEO – Advanced SEO with real-time guidance and built-in AI](https://wordpress.org/plugins/wordpress-seo/) | +4,208,117 | 601159.6 | 10,000,000 | 96 |
-| [Site Kit by Google – Analytics, Search Console, AdSense, Speed](https://wordpress.org/plugins/google-site-kit/) | +2,387,902 | 341128.9 | 5,000,000 | 84 |
-| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +2,087,450 | 298207.1 | 5,000,000 | 96 |
-| [Speed Optimizer – The All-In-One Performance-Boosting Plugin](https://wordpress.org/plugins/sg-cachepress/) | +1,655,925 | 236560.7 | 1,000,000 | 84 |
-| [WooCommerce](https://wordpress.org/plugins/woocommerce/) | +1,568,014 | 224002.0 | 7,000,000 | 90 |
-| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +1,439,870 | 205695.7 | 4,000,000 | 96 |
-| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +825,641 | 117948.7 | 2,000,000 | 94 |
-| [Elementor Agent Ready Website Builder](https://wordpress.org/plugins/elementor/) | +810,753 | 115821.9 | 10,000,000 | 90 |
-| [WPS Hide Login](https://wordpress.org/plugins/wps-hide-login/) | +724,586 | 103512.3 | 2,000,000 | 96 |
-| [Advanced Custom Fields (ACF®)](https://wordpress.org/plugins/advanced-custom-fields/) | +674,721 | 96388.7 | 2,000,000 | 90 |
-| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +534,075 | 76296.4 | 4,000,000 | 96 |
-| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +506,095 | 72299.3 | 5,000,000 | 94 |
-| [Essential Addons for Elementor – Popular Elementor Templates & Widgets](https://wordpress.org/plugins/essential-addons-for-elementor-lite/) | +505,633 | 72233.3 | 1,000,000 | 98 |
-| [Jetpack – AI Agents & MCP, Security, Backup & Analytics](https://wordpress.org/plugins/jetpack/) | +475,128 | 67875.4 | 3,000,000 | 76 |
-| [Fluent Forms – Customizable Contact Forms, Survey, Quiz, & Conversational Form Builder](https://wordpress.org/plugins/fluentform/) | +460,280 | 65754.3 | 800,000 | 96 |
+| [Yoast SEO – Advanced SEO with real-time guidance and built-in AI](https://wordpress.org/plugins/wordpress-seo/) | +4,349,717 | 621388.1 | 10,000,000 | 96 |
+| [Site Kit by Google – Analytics, Search Console, AdSense, Speed](https://wordpress.org/plugins/google-site-kit/) | +2,358,025 | 336860.7 | 5,000,000 | 84 |
+| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +2,146,941 | 306705.9 | 5,000,000 | 96 |
+| [Speed Optimizer – The All-In-One Performance-Boosting Plugin](https://wordpress.org/plugins/sg-cachepress/) | +1,658,793 | 236970.4 | 1,000,000 | 84 |
+| [WooCommerce](https://wordpress.org/plugins/woocommerce/) | +1,655,276 | 236468.0 | 7,000,000 | 90 |
+| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +1,450,398 | 207199.7 | 4,000,000 | 96 |
+| [WPS Hide Login](https://wordpress.org/plugins/wps-hide-login/) | +1,239,228 | 177032.6 | 2,000,000 | 96 |
+| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +852,561 | 121794.4 | 2,000,000 | 94 |
+| [Elementor Agent Ready Website Builder](https://wordpress.org/plugins/elementor/) | +823,500 | 117642.9 | 10,000,000 | 90 |
+| [Advanced Custom Fields (ACF®)](https://wordpress.org/plugins/advanced-custom-fields/) | +651,172 | 93024.6 | 2,000,000 | 90 |
+| [Essential Addons for Elementor – Popular Elementor Templates & Widgets](https://wordpress.org/plugins/essential-addons-for-elementor-lite/) | +517,721 | 73960.1 | 1,000,000 | 98 |
+| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +508,247 | 72606.7 | 4,000,000 | 96 |
+| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +490,808 | 70115.4 | 5,000,000 | 94 |
+| [Kadence Blocks — Page Builder Toolkit for Gutenberg Editor](https://wordpress.org/plugins/kadence-blocks/) | +462,378 | 66054.0 | 600,000 | 96 |
+| [Kadence Security – Password, Two Factor Authentication, and Brute Force Protection](https://wordpress.org/plugins/better-wp-security/) | +459,849 | 65692.7 | 700,000 | 92 |
 
 ## ⭐ This week: most new reviews
 
 | Plugin | Δ ratings | Total ratings | Rating |
 |---|---|---|---|
-| [UpdraftPlus: WP Backup & Migration Plugin](https://wordpress.org/plugins/updraftplus/) | +15 | 8,779 | 96 |
+| [UpdraftPlus: WP Backup & Migration Plugin](https://wordpress.org/plugins/updraftplus/) | +17 | 8,782 | 96 |
+| [Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents](https://wordpress.org/plugins/vibe-ai/) | +7 | 249 | 98 |
+| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +6 | 5,080 | 94 |
+| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +6 | 14,407 | 96 |
 | [TranslatePress – Translate Multilingual sites with AI Translation](https://wordpress.org/plugins/translatepress-multilingual/) | +5 | 1,681 | 94 |
 | [Discount Rules for WooCommerce](https://wordpress.org/plugins/woo-discount-rules/) | +5 | 1,438 | 98 |
-| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +5 | 5,079 | 94 |
-| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +5 | 14,406 | 96 |
-| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +4 | 5,260 | 94 |
-| [Forminator Forms – Contact Form, Payment Form & Custom Form Builder](https://wordpress.org/plugins/forminator/) | +4 | 2,164 | 96 |
-| [LoginPress | wp-login Custom Login Page Customizer](https://wordpress.org/plugins/loginpress/) | +4 | 1,101 | 96 |
-| [Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents](https://wordpress.org/plugins/vibe-ai/) | +4 | 246 | 100 |
+| [Widgets for Google Reviews](https://wordpress.org/plugins/wp-reviews-plugin-for-google/) | +5 | 2,700 | 98 |
+| [WPCode – Insert Headers and Footers + Custom Code Snippets – WordPress Code Manager](https://wordpress.org/plugins/insert-headers-and-footers/) | +4 | 1,955 | 98 |
 | [Brevo for WooCommerce](https://wordpress.org/plugins/woocommerce-sendinblue-newsletter-subscription/) | +4 | 81 | 78 |
-| [Widgets for Google Reviews](https://wordpress.org/plugins/wp-reviews-plugin-for-google/) | +4 | 2,699 | 98 |
 | [Ad Inserter – Ad Manager & AdSense Ads](https://wordpress.org/plugins/ad-inserter/) | +3 | 2,439 | 98 |
+| [Advanced Database Cleaner – Optimize & Clean Database to Speed Up Site Performance](https://wordpress.org/plugins/advanced-database-cleaner/) | +3 | 1,973 | 98 |
+| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +3 | 5,260 | 94 |
 | [All-in-One WP Migration and Backup](https://wordpress.org/plugins/all-in-one-wp-migration/) | +3 | 7,685 | 90 |
-| [Mila: AI Content Manager & MCP Server for WordPress](https://wordpress.org/plugins/e2w-mila-grow-your-business/) | +3 | 3 | 100 |
+| [Forminator Forms – Contact Form, Payment Form & Custom Form Builder](https://wordpress.org/plugins/forminator/) | +3 | 2,165 | 96 |
 | [Google for WooCommerce](https://wordpress.org/plugins/google-listings-and-ads/) | +3 | 272 | 54 |
 
 ## 🚀 This month: fast risers (highest % download growth)
 
 | Plugin | Δ downloads | Δ % | Δ installs | Rating | Tags |
 |---|---|---|---|---|---|
-| [PrintLoom – T-Shirt & Product Designer for WooCommerce](https://wordpress.org/plugins/printloom/) | +1,719 | 1577.1 | +10 | 100 | custom-t-shirt, print-shop, product-customizer, product-designer |
-| [Mailpuff – AI Email Marketing, Newsletters, Opt-in Forms and Lead Generation](https://wordpress.org/plugins/mailpuff/) | +2,924 | 1563.6 | +100 | 0 | email-marketing, mcp, newsletter, optin |
-| [LATW AI Translation for TranslatePress – Automatic Translation with OpenAI & Gemini](https://wordpress.org/plugins/latw-ai-translation-for-translatepress/) | +1,238 | 1238.0 | +10 | 100 | ai-translation, auto-translate, automatic-translation, openai |
-| [Outstation – Taxi & Cab Booking for WooCommerce](https://wordpress.org/plugins/outstation-by-webowns/) | +749 | 727.2 | +0 | 0 | airport-transfer, cab-booking, car-rental, taxi-booking |
-| [PickyBooking – Visual Table & Seat Booking Map](https://wordpress.org/plugins/pickybooking/) | +1,832 | 645.1 | +70 | 100 | floor-plan, restaurant-reservation, seat-map, table-booking |
-| [Vidal Security Decoy](https://wordpress.org/plugins/vidal-security-decoy/) | +1,180 | 468.3 | +0 | 0 | deception, decoy, honeypot, login |
-| [Hiperlink Security – 2FA, Security Headers & Hardening](https://wordpress.org/plugins/hiperlink-security/) | +1,718 | 361.7 | +0 | 0 | 2fa, content-security-policy, hardening, security |
-| [SMRK Toolkit](https://wordpress.org/plugins/smrk-toolkit/) | +454 | 193.2 | +0 | 0 | admin, duplicate, productivity, redirects |
-| [Skyphusion AI for Cloudflare](https://wordpress.org/plugins/skyphusion-ai/) | +464 | 188.6 | +0 | 0 | ai, cloudflare, search, woocommerce |
-| [Clanbite: Gaming Clan & Esports Team Website](https://wordpress.org/plugins/clanbite/) | +1,480 | 177.9 | +0 | 0 | clan, community, esports, gaming |
-| [Blinkimg Image Optimizer: Convert to WebP & AVIF, Compress Images, Same Quality](https://wordpress.org/plugins/blinkimg-image-compressor-converter/) | +395 | 167.4 | +0 | 100 | avif, compress-images, convert-webp, image-optimization |
-| [BuchungsDesk Booking System](https://wordpress.org/plugins/buchungsdesk-booking-system/) | +346 | 160.9 | +0 | 0 | appointments, booking, calendar, private-lessons |
-| [Stedica CRM](https://wordpress.org/plugins/stedica-crm/) | +377 | 159.7 | +0 | 0 | contacts, crm, customer-management, lead-scoring |
-| [RecordToko](https://wordpress.org/plugins/recordtoko/) | +938 | 145.0 | +0 | 100 | discogs, qr-code, records, vinyl |
-| [EC ‑ GDPR Cookie Banner](https://wordpress.org/plugins/entangle-cookie-consent/) | +266 | 135.7 | +10 | 0 | ccpa, cookie-banner, cookie-consent, gdpr |
+| [Mailpuff – AI Email Marketing, Newsletters & Signup Forms](https://wordpress.org/plugins/mailpuff/) | +3,227 | 1725.7 | +100 | 0 | email-marketing, mcp, newsletter, signup-forms |
+| [PrintLoom – T-Shirt & Product Designer for WooCommerce](https://wordpress.org/plugins/printloom/) | +1,796 | 1647.7 | +10 | 100 | custom-t-shirt, print-shop, product-customizer, product-designer |
+| [PickyBooking – Visual Table & Seat Booking Map](https://wordpress.org/plugins/pickybooking/) | +1,952 | 687.3 | +70 | 100 | floor-plan, restaurant-reservation, seat-map, table-booking |
+| [Vidal Security Decoy](https://wordpress.org/plugins/vidal-security-decoy/) | +1,224 | 485.7 | +0 | 0 | deception, decoy, honeypot, login |
+| [WPIntegrations Form Connector for MailerLite](https://wordpress.org/plugins/wpintegrations-connector-for-mailerlite/) | +402 | 394.1 | +10 | 0 | contact-form-7, elementor, gravity-forms, mailerlite |
+| [TrustVerify for WooCommerce — Fraud Prevention & Order Risk Scoring](https://wordpress.org/plugins/trustverify-for-woocommerce/) | +448 | 382.9 | +0 | 0 | fraud, fraud-prevention, order-fraud, risk |
+| [GetConsentio Cookie Banner – Cookie Consent & Cookie Notice for GDPR, CCPA & Google Consent Mode v2](https://wordpress.org/plugins/getconsentio-cookie-banner/) | +531 | 329.8 | +0 | 0 | cookie-banner, cookie-consent, cookie-notice, gdpr |
+| [Axle Page Template Usage](https://wordpress.org/plugins/axle-page-template-usage/) | +324 | 300.0 | +10 | 0 | admin-column, block-theme, filter, page-template |
+| [Vidal Security AI](https://wordpress.org/plugins/vidal-security-ai/) | +932 | 296.8 | +0 | 0 | firewall, hardening, login-security, security |
+| [Insight Templates & Elements — Assign Block Templates](https://wordpress.org/plugins/insight-templates-elements/) | +382 | 276.8 | +0 | 0 | block-templates, block-theme, full-site-editing, page-templates |
+| [AiProfile Inside](https://wordpress.org/plugins/aiprofile-inside/) | +760 | 215.3 | +20 | 0 | ai, chatbot, faq, lead |
+| [Skyphusion AI for Cloudflare](https://wordpress.org/plugins/skyphusion-ai/) | +498 | 202.4 | +0 | 0 | ai, cloudflare, search, woocommerce |
+| [PressHelm AI Site Developer – Website Doctor, MCP Server & Telegram AI Agent](https://wordpress.org/plugins/presshelm-ai/) | +383 | 179.8 | +0 | 0 | ai-agent, chatgpt, claude, mcp |
+| [Anar – OTP Login, Registration & WooCommerce SMS](https://wordpress.org/plugins/anar-toolkit/) | +2,284 | 172.0 | +30 | 0 | abandoned-cart, otp, sms, social-login |
+| [Stedica CRM](https://wordpress.org/plugins/stedica-crm/) | +401 | 169.9 | +0 | 0 | contacts, crm, customer-management, lead-scoring |
 
 ## 🔥 This month: booming (biggest absolute download gain)
 
 | Plugin | Δ downloads | DL/day | Active installs | Rating |
 |---|---|---|---|---|
-| [Yoast SEO – Advanced SEO with real-time guidance and built-in AI](https://wordpress.org/plugins/wordpress-seo/) | +10,855,515 | 387697.0 | 10,000,000 | 96 |
-| [Elementor Agent Ready Website Builder](https://wordpress.org/plugins/elementor/) | +9,503,132 | 339397.6 | 10,000,000 | 90 |
-| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +7,276,320 | 259868.6 | 5,000,000 | 96 |
-| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +7,104,978 | 253749.2 | 5,000,000 | 94 |
-| [Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention](https://wordpress.org/plugins/limit-login-attempts-reloaded/) | +6,713,261 | 239759.3 | 1,000,000 | 96 |
-| [Site Kit by Google – Analytics, Search Console, AdSense, Speed](https://wordpress.org/plugins/google-site-kit/) | +5,731,229 | 204686.8 | 5,000,000 | 84 |
-| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +4,763,442 | 170122.9 | 4,000,000 | 96 |
-| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +4,289,318 | 153189.9 | 4,000,000 | 96 |
-| [WooCommerce](https://wordpress.org/plugins/woocommerce/) | +3,822,043 | 136501.5 | 7,000,000 | 90 |
-| [LiteSpeed Cache](https://wordpress.org/plugins/litespeed-cache/) | +3,382,999 | 120821.4 | 7,000,000 | 96 |
-| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +2,874,307 | 102653.8 | 2,000,000 | 94 |
-| [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) | +2,727,252 | 97401.9 | 10,000,000 | 80 |
-| [Jetpack – AI Agents & MCP, Security, Backup & Analytics](https://wordpress.org/plugins/jetpack/) | +2,513,128 | 89754.6 | 3,000,000 | 76 |
-| [All-in-One WP Migration and Backup](https://wordpress.org/plugins/all-in-one-wp-migration/) | +2,297,881 | 82067.2 | 5,000,000 | 90 |
-| [Essential Addons for Elementor – Popular Elementor Templates & Widgets](https://wordpress.org/plugins/essential-addons-for-elementor-lite/) | +2,251,704 | 80418.0 | 1,000,000 | 98 |
+| [Yoast SEO – Advanced SEO with real-time guidance and built-in AI](https://wordpress.org/plugins/wordpress-seo/) | +10,997,115 | 379210.9 | 10,000,000 | 96 |
+| [Elementor Agent Ready Website Builder](https://wordpress.org/plugins/elementor/) | +9,633,444 | 332187.7 | 10,000,000 | 90 |
+| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +7,376,072 | 254347.3 | 5,000,000 | 96 |
+| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +7,158,507 | 246845.1 | 5,000,000 | 94 |
+| [Limit Login Attempts Security – Login Security, 2FA, Firewall, Brute Force Prevention](https://wordpress.org/plugins/limit-login-attempts-reloaded/) | +6,726,952 | 231963.9 | 1,000,000 | 96 |
+| [Site Kit by Google – Analytics, Search Console, AdSense, Speed](https://wordpress.org/plugins/google-site-kit/) | +5,731,229 | 197628.6 | 5,000,000 | 84 |
+| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +4,810,971 | 165895.6 | 4,000,000 | 96 |
+| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +4,329,730 | 149301.0 | 4,000,000 | 96 |
+| [WooCommerce](https://wordpress.org/plugins/woocommerce/) | +3,961,968 | 136619.6 | 7,000,000 | 90 |
+| [LiteSpeed Cache](https://wordpress.org/plugins/litespeed-cache/) | +3,421,139 | 117970.3 | 7,000,000 | 96 |
+| [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +2,920,324 | 100700.8 | 2,000,000 | 94 |
+| [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) | +2,758,921 | 95135.2 | 10,000,000 | 80 |
+| [Jetpack – AI Agents & MCP, Security, Backup & Analytics](https://wordpress.org/plugins/jetpack/) | +2,557,936 | 88204.7 | 3,000,000 | 76 |
+| [All-in-One WP Migration and Backup](https://wordpress.org/plugins/all-in-one-wp-migration/) | +2,343,631 | 80814.9 | 5,000,000 | 90 |
+| [Essential Addons for Elementor – Popular Elementor Templates & Widgets](https://wordpress.org/plugins/essential-addons-for-elementor-lite/) | +2,278,590 | 78572.1 | 1,000,000 | 98 |
 
 ## ⭐ This month: most new reviews
 
 | Plugin | Δ ratings | Total ratings | Rating |
 |---|---|---|---|
-| [UpdraftPlus: WP Backup & Migration Plugin](https://wordpress.org/plugins/updraftplus/) | +42 | 8,779 | 96 |
-| [Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents](https://wordpress.org/plugins/vibe-ai/) | +25 | 246 | 100 |
-| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +25 | 5,079 | 94 |
+| [UpdraftPlus: WP Backup & Migration Plugin](https://wordpress.org/plugins/updraftplus/) | +45 | 8,782 | 96 |
+| [Vibe AI – MCP Server for WordPress, works with Claude, ChatGPT & other AI MCP agents](https://wordpress.org/plugins/vibe-ai/) | +28 | 249 | 98 |
+| [Wordfence Security – Firewall, Malware Scan, and Login Security](https://wordpress.org/plugins/wordfence/) | +26 | 5,080 | 94 |
+| [Widgets for Google Reviews](https://wordpress.org/plugins/wp-reviews-plugin-for-google/) | +25 | 2,700 | 98 |
 | [Discount Rules for WooCommerce](https://wordpress.org/plugins/woo-discount-rules/) | +24 | 1,438 | 98 |
-| [Widgets for Google Reviews](https://wordpress.org/plugins/wp-reviews-plugin-for-google/) | +24 | 2,699 | 98 |
-| [LoginPress | wp-login Custom Login Page Customizer](https://wordpress.org/plugins/loginpress/) | +20 | 1,101 | 96 |
+| [LoginPress | wp-login Custom Login Page Customizer](https://wordpress.org/plugins/loginpress/) | +21 | 1,102 | 96 |
 | [All in One SEO – AI SEO Plugin to Boost SEO Rankings & Traffic (Schema, Local SEO, Sitemap & SEO Insights)](https://wordpress.org/plugins/all-in-one-seo-pack/) | +19 | 5,260 | 94 |
 | [Brevo for WooCommerce](https://wordpress.org/plugins/woocommerce-sendinblue-newsletter-subscription/) | +19 | 81 | 78 |
-| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +18 | 5,235 | 96 |
-| [WPCode – Insert Headers and Footers + Custom Code Snippets – WordPress Code Manager](https://wordpress.org/plugins/insert-headers-and-footers/) | +17 | 1,954 | 98 |
+| [WP Mail SMTP by WPForms – SMTP for Reliable Email Delivery with Gmail, Outlook, Amazon SES, Brevo, Other SMTP & More](https://wordpress.org/plugins/wp-mail-smtp/) | +19 | 5,236 | 96 |
+| [WPCode – Insert Headers and Footers + Custom Code Snippets – WordPress Code Manager](https://wordpress.org/plugins/insert-headers-and-footers/) | +18 | 1,955 | 98 |
 | [AI Engine – MCP Server & AI Chatbot for WordPress, with Claude, ChatGPT & Gemini](https://wordpress.org/plugins/ai-engine/) | +16 | 896 | 98 |
-| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +14 | 7,543 | 96 |
-| [Elementor Agent Ready Website Builder](https://wordpress.org/plugins/elementor/) | +11 | 7,339 | 90 |
-| [Forminator Forms – Contact Form, Payment Form & Custom Form Builder](https://wordpress.org/plugins/forminator/) | +11 | 2,164 | 96 |
-| [Translate WordPress with GTranslate](https://wordpress.org/plugins/gtranslate/) | +11 | 4,975 | 98 |
+| [Rank Math SEO – Advanced Schema & AI SEO Tools to Dominate SEO Rankings](https://wordpress.org/plugins/seo-by-rank-math/) | +15 | 7,544 | 96 |
+| [Forminator Forms – Contact Form, Payment Form & Custom Form Builder](https://wordpress.org/plugins/forminator/) | +12 | 2,165 | 96 |
+| [Polylang](https://wordpress.org/plugins/polylang/) | +12 | 3,022 | 94 |
+| [WPForms – AI Form Builder for WordPress – Contact Forms, Payment Forms, Survey Form, Quiz & More](https://wordpress.org/plugins/wpforms-lite/) | +12 | 14,407 | 96 |
 
 ## 🏷️ Category heat (where new & rising plugins cluster)
 
 | Tag | New plugins | Rising | Δ downloads | Examples |
 |---|---|---|---|---|
-| woocommerce | 320 | 6 | +2,664 | wpallimport-order-import-for-woocommerce, egariums-bulk-publisher-for-printify, cloudprinter |
-| seo | 68 | 1 | +454 | prevel-alt-text-generator, cyrus-seo-toolkit, itpcplus-seo |
-| ai | 62 | 1 | +464 | contai-connector, buildwire, prevel-alt-text-generator |
-| security | 45 | 2 | +2,898 | lenora-security, hive-shield-ip-blacklist, dottor-marc-security-checkup |
-| elementor | 41 | 1 | +282 | buildwire, orapulsesync, wise-addons-for-elementor |
-| booking | 30 | 3 | +658 | tiborandevu, emmie-connector, cadre-reservation |
-| chatbot | 32 | 0 | +0 | storehuman-for-woocommerce, samomind-ai-assistant, chatleadr |
-| analytics | 29 | 0 | +0 | wiztastic-analytics, basketwise, editorial-task-advisor |
-| live-chat | 29 | 0 | +0 | parlar-chat, gptagent-ai-agent, nexly-agents |
-| customer-support | 27 | 0 | +0 | samomind-ai-assistant, parlar-chat, nexly-agents |
-| ai-chatbot | 26 | 0 | +0 | storehuman-for-woocommerce, gsm-ai-vortex-chatbox, pinci-fashion-shopping-assistant |
-| email | 25 | 1 | +395 | basketwise, attendee-mailer-for-event-tickets, khrlzhfr-simple-csv-mailer |
-| checkout | 24 | 0 | +0 | nahnu-surecart-theme, hupiko, chic-checkout |
-| performance | 24 | 0 | +0 | cachewise, nexivyn-suite, brightfix |
-| llms-txt | 24 | 0 | +0 | reflexa-agent, feedtrix, 313-ai-agent-ready |
-| mcp | 22 | 1 | +2,924 | buildwire, e2w-mila-grow-your-business, qalamwatch |
-| whatsapp | 23 | 0 | +0 | askdesk-chat-for-woocommerce, bigloop-call-button-contact-bar, softsquare-cod-confirmation-for-woocommerce |
-| accessibility | 22 | 0 | +0 | prevel-alt-text-generator, plainly-accessible, latw-ai-alt-text |
-| schema | 21 | 0 | +0 | cyrus-seo-toolkit, nice-rank-seo, optiq-seo |
-| gdpr | 21 | 0 | +0 | enkrat-cookie, hiperlink-consent, skubee-cookie-consent-monitor |
+| woocommerce | 316 | 6 | +4,458 | wpallimport-order-import-for-woocommerce, egariums-bulk-publisher-for-printify, cloudprinter |
+| seo | 69 | 1 | +276 | prevel-alt-text-generator, cyrus-seo-toolkit, itpcplus-seo |
+| ai | 62 | 3 | +1,534 | contai-connector, rankit-agent-ready, prevel-alt-text-generator |
+| security | 42 | 2 | +2,156 | dottor-marc-security-checkup, tegatai-secure, draco-insomnis |
+| elementor | 39 | 1 | +402 | orapulsesync, kodely-widgets-for-elementor, wpintegrations-connector-for-klaviyo |
+| chatbot | 31 | 2 | +1,022 | wirtualnyczat-ai-chatbot, storehuman-for-woocommerce, chatleadr |
+| analytics | 29 | 0 | +0 | wiztastic-analytics, ziplogger-error-monitoring-session-replay, editorial-task-advisor |
+| live-chat | 28 | 1 | +262 | salescloser-widget, mellodesk, silentchat |
+| booking | 25 | 0 | +0 | sbs-kalender-assistent, smstunnel-notifications-for-amelia, crisconnect-car-rental-booking |
+| gdpr | 24 | 1 | +531 | cookie-rocks, enkrat-cookie, smartgenie-cookie-consent |
+| email | 24 | 1 | +417 | sflwa-system-email-wrapper, eraclito-dmarc-compliance, rms-smtp |
+| checkout | 24 | 1 | +253 | hupiko, felipenor-pix-checkout-for-mercado-pago, chic-checkout |
+| customer-support | 24 | 0 | +0 | aislebot-ai-chat-assistant, postlora-for-woocommerce, intellidget |
+| llms-txt | 23 | 1 | +760 | lightsite-ai-discovery, wrb-ai-search-visibility, 313-ai-agent-ready |
+| contact-form-7 | 23 | 1 | +402 | wpintegrations-connector-for-klaviyo, aarye-marketing-addon, elemweb-spam-protection |
+| ai-chatbot | 23 | 1 | +262 | wirtualnyczat-ai-chatbot, storehuman-for-woocommerce, aislebot-ai-chat-assistant |
+| accessibility | 23 | 0 | +0 | prevel-alt-text-generator, localtools-studio-accessibility-audit, plainly-accessible |
+| whatsapp | 23 | 0 | +0 | bigloop-call-button-contact-bar, mersal-notifications, softsquare-cod-confirmation-for-woocommerce |
+| forms | 22 | 0 | +0 | craftforms, agenekt, phone-country-flag-for-formcraft |
+| schema | 21 | 0 | +0 | cyrus-seo-toolkit, nice-rank-seo, magnero-seo |
 
 ## 🗣️ What users are saying (tracked plugins)
 
@@ -206,6 +206,8 @@ Snapshots: 28 · plugins tracked today: 2,815 · 7-day baseline: 2026-12-12 · 3
 
 ### webnotics-website-cro-audit – 4 new reviews this month, stars seen: {}
 
+### schemadeck – 3 new reviews this month, stars seen: {}
+
 ### mg-true-backup – 3 new reviews this month, stars seen: {}
 
 ### screencraft – 3 new reviews this month, stars seen: {}
@@ -216,5 +218,3 @@ Snapshots: 28 · plugins tracked today: 2,815 · 7-day baseline: 2026-12-12 · 3
 - **[Mila: AI Content Manager & MCP Server for WordPress] The Best AI Plugin for SEO and WordPress Site Management (5 stars)** (adinwal): Replies: 0 Rating: 5 stars I absolutely love this plugin! I use MILA to manage my products, write blog posts, improve my SEO, create internal links and so much 
 
 ### acreative-private-document-area – 3 new reviews this month, stars seen: {}
-
-### contai-connector – 1 new reviews this month, stars seen: {}

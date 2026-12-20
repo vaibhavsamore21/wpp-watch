@@ -1,0 +1,35 @@
+{
+ "reviews": [
+  {
+   "author": "Aman Pandey",
+   "date": "Fri, 18 Dec 2026 14:34:56 +0000",
+   "first_seen": "2026-12-20",
+   "guid": "https://wordpress.org/support/topic/title-a-powerful-and-easy-to-use-schema-management-plugin-for-wordpress/",
+   "link": "https://wordpress.org/support/topic/title-a-powerful-and-easy-to-use-schema-management-plugin-for-wordpress/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars SchemaDeck is an excellent plugin for managing structured data and Schema.org markup in WordPress. I really like its clean interface and the flexibility it provides through both the visual schema builder and JSON-LD editor. The built-in schema templates, automatic suggestions, real-time validation, and schema quality score make managing structured data much easier. The Elementor integration and support for ACF and custom fields are also great additions, especially for developers working on custom WordPress websites. I particularly appreciate the ability to manage schemas centrally across multiple pages, along with the lightweight approach and offline functionality. Overall, a well-thought-out plugin with genuinely useful features for improving structured data implementation. Highly recommended for WordPress developers and SEO professionals! This topic was modified 1 day, 17 hours ago by Aman Pandey . This topic was modified 1 day, 17 hours ago by Aman Pandey .",
+   "title": "[SchemaDeck] Title: A Powerful and Easy-to-Use Schema Management Plugin for WordPress (5 stars)"
+  },
+  {
+   "author": "gaurang118",
+   "date": "Thu, 17 Dec 2026 11:40:15 +0000",
+   "first_seen": "2026-12-20",
+   "guid": "https://wordpress.org/support/topic/schemadeck-wordpress-plugin-review-connected-json-ld-without-the-bloat/",
+   "link": "https://wordpress.org/support/topic/schemadeck-wordpress-plugin-review-connected-json-ld-without-the-bloat/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars SchemaDeck makes adding structured data to WordPress effortless. The visual form builder and real-time JSON-LD validator save a lot of time, and it works smoothly alongside existing SEO plugins without adding any bloat. A must-have free tool for clean Schema.org markup! This topic was modified 2 days, 20 hours ago by gaurang118 . This topic was modified 2 days, 20 hours ago by gaurang118 .",
+   "title": "[SchemaDeck] Lightweight, Clean, and Super Easy Schema Plugin! (5 stars)"
+  },
+  {
+   "author": "jeelpatel1011",
+   "date": "Thu, 17 Dec 2026 09:29:10 +0000",
+   "first_seen": "2026-12-20",
+   "guid": "https://wordpress.org/support/topic/a-powerful-and-user-friendly-schema-management-plugin/",
+   "link": "https://wordpress.org/support/topic/a-powerful-and-user-friendly-schema-management-plugin/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars SchemaDeck looks like a great addition to WordPress! It provides an easy and efficient way to manage Schema Markup, helping websites improve their structured data and search engine understanding. The visual schema builder and Elementor integration make it especially useful for developers and website owners. Great work on this plugin!",
+   "title": "[SchemaDeck] A Powerful and User-Friendly Schema Management Plugin (5 stars)"
+  }
+ ],
+ "slug": "schemadeck"
+}
