@@ -1,0 +1,45 @@
+{
+ "reviews": [
+  {
+   "author": "essenza28",
+   "date": "Wed, 23 Dec 2026 04:42:27 +0000",
+   "first_seen": "2026-12-23",
+   "guid": "https://wordpress.org/support/topic/so-far-so-good-1316/",
+   "link": "https://wordpress.org/support/topic/so-far-so-good-1316/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Just came across this new plugin. Still testing it on a staging site but first impressions are good. Seems expensive though, I’m using the free version, hope I’m not too much limited.",
+   "title": "[Coursehall: Course Registration with Seat Limits] So far so good (5 stars)"
+  },
+  {
+   "author": "lavekvvvi",
+   "date": "Wed, 23 Dec 2026 04:35:17 +0000",
+   "first_seen": "2026-12-23",
+   "guid": "https://wordpress.org/support/topic/would-love-to-see-stripe-integration/",
+   "link": "https://wordpress.org/support/topic/would-love-to-see-stripe-integration/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Really like the way courses and registrations are handled. Being able to collect payments directly via Stripe would make this a complete solution. Any chance?",
+   "title": "[Coursehall: Course Registration with Seat Limits] Would love to see Stripe integration (5 stars)"
+  },
+  {
+   "author": "joelkauko",
+   "date": "Tue, 22 Dec 2026 23:00:27 +0000",
+   "first_seen": "2026-12-23",
+   "guid": "https://wordpress.org/support/topic/perfect-for-small-workshops/",
+   "link": "https://wordpress.org/support/topic/perfect-for-small-workshops/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars We run workshops with limited spots, and this plugin makes managing registrations much easier. No more spreadsheets lol.",
+   "title": "[Coursehall: Course Registration with Seat Limits] Perfect for small workshops (5 stars)"
+  },
+  {
+   "author": "thiagoduque",
+   "date": "Tue, 22 Dec 2026 02:25:14 +0000",
+   "first_seen": "2026-12-23",
+   "guid": "https://wordpress.org/support/topic/awesome-plugin-7548/",
+   "link": "https://wordpress.org/support/topic/awesome-plugin-7548/",
+   "stars": null,
+   "text": "Replies: 0 Rating: 5 stars Great plugin so far! I much prefer the backend to that of Events Calendar Pro. The free version already covers everything I need, so I haven’t had to upgrade to premium yet.",
+   "title": "[Coursehall: Course Registration with Seat Limits] Awesome plugin (5 stars)"
+  }
+ ],
+ "slug": "coursehall"
+}
